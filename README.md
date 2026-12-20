@@ -1,2 +1,7 @@
-# LABKI-WEB-2026-YEAR
-Лабораторні роботи №1–10 з курсу «Веб-технології»: HTML/CSS верстка, Vanilla JS CRUD + Express REST API та React.js SPA (Router, Axios, Redux).
+# Лабораторна 4: CRUD JS — Create/Edit
+
+Форми створення та редагування з HTML-валідацією і повідомленнями через alert(). Дані зберігаються в localStorage (без бекенду, без видалення).
+
+## Запуск
+
+Відкрийте `index.html` у браузері.
