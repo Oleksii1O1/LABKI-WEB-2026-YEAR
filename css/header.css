@@ -1,0 +1,120 @@
+.header {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 130px;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 49px;
+  height: 35px;
+  margin-right: 120px;
+  position: relative;
+}
+
+.header__logo-img {
+  width: 49px;
+  height: 35px;
+  pointer-events: none;
+}
+
+.header__logo:hover .header__logo-img {
+  transform: scale(25) skew(-60deg) translateY(-2px);
+}
+
+.header__nav {
+  margin-right: auto;
+}
+
+.header__menu {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.header__menu-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text);
+  line-height: 1.6;
+  padding: 5px 0;
+  position: relative;
+}
+
+.header__menu-link::after {
+  display: block;
+  content: attr(data-text);
+  font-weight: 600;
+  height: 0;
+  line-height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.header__menu-link:hover,
+.header__menu-link--active {
+  color: var(--color-heading);
+  font-weight: 600;
+  transform: scale(1.1);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+}
+
+.header__btn .btn__content,
+.header__btn:not(:has(.btn__content)) {
+  padding: 19px 30px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.header__burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.header__burger-line {
+  display: block;
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--color-heading);
+}
+
+.header__burger[aria-expanded="true"] .header__burger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.header__burger[aria-expanded="true"] .header__burger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.header__burger[aria-expanded="true"] .header__burger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
