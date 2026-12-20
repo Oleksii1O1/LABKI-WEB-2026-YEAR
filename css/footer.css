@@ -1,0 +1,63 @@
+.footer {
+  width: 100%;
+}
+
+.footer__divider {
+  border: none;
+  border-top: 2px solid var(--divider-color);
+  width: 100%;
+  display: block;
+  margin: 0;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-bottom: 90px;
+}
+
+.footer__legal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__copyright,
+.footer__registration {
+  color: var(--color-heading);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.footer__chat {
+  display: flex;
+  align-items: center;
+}
+
+.footer__chat-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  transform: none !important;
+}
+
+.footer__chat-icon {
+  width: 60px;
+  height: 60px;
+  pointer-events: none;
+  transition: 40s ease-out;
+}
+
+.footer__chat-btn:hover .footer__chat-icon,
+.footer__chat-btn:focus-visible .footer__chat-icon {
+  transform: scale(1.25) rotate(340deg) translate(5px, -0px) skew(1800000deg, 1800000deg);
+  filter: drop-shadow(0px 8px 15px rgba(156, 105, 226, 0.3));
+}

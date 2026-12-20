@@ -1,0 +1,31 @@
+:root {
+  --color-primary: #9c69e2;
+  --color-primary-dark: #844ecd;
+  --color-accent: #f063b8;
+  --color-accent-dark: #d84ea2;
+  --color-heading: #212353;
+  --color-text: #4b5d68;
+  --color-white: #ffffff;
+
+  --bg-about: rgba(240, 99, 184, 0.15);
+  --bg-card-search: #f0faf9;
+  --bg-card-access: #f6f0fd;
+  --bg-card-print: #fef0f8;
+  --bg-card-security: #eaf6fc;
+  --divider-color: rgba(156, 105, 226, 0.2);
+
+  --font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  --container-width: 1118px;
+  --container-padding: 20px;
+  --border-radius-card: 50px;
+  --border-radius-pill: 50px;
+
+  --shadow-btn: 0px 5px 5px 0px rgba(75, 93, 104, 0.1);
+  --shadow-btn-hover: 0px 8px 15px 0px rgba(75, 93, 104, 0.2);
+  --shadow-chat-hover: 0px 8px 15px 0px rgba(156, 105, 226, 0.3);
+
+  --transition-fast: 0.2s ease-out;
+  --transition-normal: 0.3s ease-out;
+}
+
