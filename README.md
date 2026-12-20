@@ -1,2 +1,10 @@
-# LABKI-WEB-2026-YEAR
-Лабораторні роботи №1–10 з курсу «Веб-технології»: HTML/CSS верстка, Vanilla JS CRUD + Express REST API та React.js SPA (Router, Axios, Redux).
+# Лабораторна 6: React — Home page
+
+Головна сторінка на React (функціональні компоненти, 5+ файлів компонентів).
+
+## Запуск
+
+```bash
+npm install
+npm start
+```

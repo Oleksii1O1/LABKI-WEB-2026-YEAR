@@ -1,0 +1,28 @@
+.header {
+  border-bottom: 1px solid #dee2e6;
+  background-color: #ffffff;
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #212529;
+  letter-spacing: 0.5px;
+}
+
+.cart-status {
+  font-size: 14px;
+  color: #6c757d;
+  background-color: #e9ecef;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
