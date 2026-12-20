@@ -1,2 +1,10 @@
-# LABKI-WEB-2026-YEAR
-Лабораторні роботи №1–10 з курсу «Веб-технології»: HTML/CSS верстка, Vanilla JS CRUD + Express REST API та React.js SPA (Router, Axios, Redux).
+# Лабораторна 10: React — Redux, сторінка кошика
+
+Кошик на Redux (actions/reducers/store, useSelector, useDispatch), додавання/видалення товарів.
+
+## Запуск
+
+```bash
+npm install
+npm run dev   # сервер + React
+```
