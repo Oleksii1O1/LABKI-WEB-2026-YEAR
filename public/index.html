@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Українське пиво та культура споживання</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Українське пиво та культура споживання</h1>
+      <button id="burger-btn" type="button">☰</button>
+    </div>
+    <div id="menu">
+      <nav>
+        <a href="#art">Мистецтво пиття</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#create">Створити пиво</a>
+        <a href="#edit">Редагувати пиво</a>
+      </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="art">
+      <h2>The Art of Drinking Beer</h2>
+      <p>Відповідальне споживання передбачає помірність та повагу до свого організму.</p>
+      <p>Оптимальна температура подачі світлих українських лагерів становить 6-8°C. Правильний келих (тюльпан або класична пінта) допомагає розкрити тонкий аромат хмелю та втримати стійку піну. Пиво варто смакувати неспішно, розрізняючи відтінки солоду та свіжої гірчинки.</p>
+    </section>
+
+    <section id="catalog">
+      <h2>Каталог українського пива</h2>
+      <div class="controls">
+        <input type="text" id="search-input" placeholder="Пошук за назвою...">
+        <select id="sort-select">
+          <option value="default">Сортування: за замовчуванням</option>
+          <option value="price-asc">Ціна: від найдешевшого</option>
+          <option value="price-desc">Ціна: від найдорожчого</option>
+          <option value="abv-asc">Міцність: за зростанням</option>
+          <option value="abv-desc">Міцність: за спаданням</option>
+        </select>
+        <button id="count-btn" type="button">Порахувати загальну вартість</button>
+        <span id="total-display"></span>
+      </div>
+      <div id="beer-list" class="beer-list"></div>
+    </section>
+
+    <section id="create">
+      <h2>Створити пиво</h2>
+      <form id="create-form">
+        <input type="text" id="create-name" placeholder="Назва" required minlength="2">
+        <input type="text" id="create-desc" placeholder="Короткий опис" required minlength="5">
+        <input type="number" id="create-price" placeholder="Ціна (грн)" required min="1" step="0.5">
+        <input type="number" id="create-volume" placeholder="Об'єм (мл)" required min="100" max="5000">
+        <input type="number" id="create-abv" placeholder="Міцність (%)" required min="0" max="20" step="0.1">
+        <input type="url" id="create-image" placeholder="URL зображення (необов'язково)">
+        <button type="submit">Створити</button>
+      </form>
+    </section>
+
+    <section id="edit">
+      <h2>Редагувати пиво</h2>
+      <p id="edit-status">Оберіть пиво для редагування.</p>
+      <form id="edit-form">
+        <input type="text" id="edit-name" placeholder="Назва" required minlength="2">
+        <input type="text" id="edit-desc" placeholder="Короткий опис" required minlength="5">
+        <input type="number" id="edit-price" placeholder="Ціна (грн)" required min="1" step="0.5">
+        <input type="number" id="edit-volume" placeholder="Об'єм (мл)" required min="100" max="5000">
+        <input type="number" id="edit-abv" placeholder="Міцність (%)" required min="0" max="20" step="0.1">
+        <input type="text" id="edit-image" placeholder="URL зображення (необов'язково)">
+        <button type="submit">Зберегти зміни</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 Каталог українського пива</p>
+  </footer>
+
+  <script src="storage.js"></script>
+  <script src="dom.js"></script>
+  <script src="catalog.js"></script>
+  <script src="create.js"></script>
+  <script src="edit.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>
