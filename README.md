@@ -1,2 +1,10 @@
-# LABKI-WEB-2026-YEAR
-Лабораторні роботи №1–10 з курсу «Веб-технології»: HTML/CSS верстка, Vanilla JS CRUD + Express REST API та React.js SPA (Router, Axios, Redux).
+# Лабораторна 7: React — Catalog page та маршрутизація
+
+Сторінка каталогу (array.map), react-router-dom, компоненти PrimaryButton/Select. Фільтри й пошук ще без логіки.
+
+## Запуск
+
+```bash
+npm install
+npm start
+```
